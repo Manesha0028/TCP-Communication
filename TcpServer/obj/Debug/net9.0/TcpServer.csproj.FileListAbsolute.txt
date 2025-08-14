@@ -1,0 +1,42 @@
+E:\6 Semester\PDC\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.exe
+E:\6 Semester\PDC\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.deps.json
+E:\6 Semester\PDC\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.runtimeconfig.json
+E:\6 Semester\PDC\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.dll
+E:\6 Semester\PDC\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.pdb
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.GeneratedMSBuildEditorConfig.editorconfig
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfoInputs.cache
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfo.cs
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.csproj.CoreCompileInputs.cache
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.dll
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\refint\TcpServer.dll
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.pdb
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.genruntimeconfig.cache
+E:\6 Semester\PDC\Asiment 1\TcpServer\obj\Debug\net9.0\ref\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.exe
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.deps.json
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.runtimeconfig.json
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\bin\Debug\net9.0\TcpServer.pdb
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfoInputs.cache
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfo.cs
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.csproj.CoreCompileInputs.cache
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\refint\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.pdb
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\TcpServer.genruntimeconfig.cache
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\Asiment 1\TcpServer\obj\Debug\net9.0\ref\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\bin\Debug\net9.0\TcpServer.exe
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\bin\Debug\net9.0\TcpServer.deps.json
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\bin\Debug\net9.0\TcpServer.runtimeconfig.json
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\bin\Debug\net9.0\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\bin\Debug\net9.0\TcpServer.pdb
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfoInputs.cache
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfo.cs
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.csproj.CoreCompileInputs.cache
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\refint\TcpServer.dll
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.pdb
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\TcpServer.genruntimeconfig.cache
+D:\Manesha\KDU\6 sem\PDU\Assignments\TCP Communication\TCP Communication\TcpServer\obj\Debug\net9.0\ref\TcpServer.dll
